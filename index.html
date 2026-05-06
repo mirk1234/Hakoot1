@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hakoot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Кнопка зміни теми в правому нижньому куті -->
+    <button id="theme-toggle" class="theme-btn">🌙</button>
+
+    <div class="app-container">
+        <div id="start-screen" class="screen">
+            <h2>Вітаємо у Квізі!</h2>
+            <button id="start-btn">Почати</button>
+        </div>
+        
+        <div id="quiz-screen" class="screen hide">
+            <div class="header">
+                <span id="timer">Час: 15</span>
+                <span id="score-display">Бали: 0</span>
+            </div>
+            
+            <!-- Запитання та відповіді тепер поза блоком header -->
+            <h2 id="question-text">Текст запитання буде тут</h2>
+            <div id="answers-container">
+                <!-- Варіанти відповідей додаватимуться сюди через JS -->
+            </div>
+        </div>
+        
+        <div id="result-screen" class="screen hide">
+            <h2>Квіз Завершено!</h2>
+            <p id="result-text"></p>
+            <button id="restart-btn">Спробувати ще</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
